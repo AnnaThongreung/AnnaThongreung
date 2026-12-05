@@ -1,6 +1,6 @@
 ### Hey there! 👋
 
-I'm Anna, a Computer Engineering student (AI Track) at Sirindhorn International Institute of Technology (SIIT), Thammasat University 🇹🇭. I build full-stack web apps, AI models, and embedded hardware projects, if an idea pops into my head, chances are I'll build it and ship it.
+I'm Anna, a Computer Engineering student at Sirindhorn International Institute of Technology (SIIT), Thammasat University 🇹🇭. I build full-stack web apps, AI models, and embedded hardware projects, if an idea pops into my head, chances are I'll build it and ship it.
 
 🚀 Featured Projects
 - Campus Marketplace: Full-stack web platform built with Node.js, Express.js, and MySQL featuring role-based access control, database triggers, and seller dashboards.
