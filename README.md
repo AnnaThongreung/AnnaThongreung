@@ -1,4 +1,4 @@
-Hey there! 👋
+### Hey there! 👋
 
 I'm Anna, a Computer Engineering student (AI Track) at Sirindhorn International Institute of Technology (SIIT), Thammasat University 🇹🇭. I build full-stack web apps, AI models, and embedded hardware projects, if an idea pops into my head, chances are I'll build it and ship it.
 
